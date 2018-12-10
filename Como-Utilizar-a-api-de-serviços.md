@@ -58,8 +58,9 @@ curl -X DELETE "https://test-platcorp-v1-api.herokuapp.com/clientes/1";
 ### Como gerar as requisições Http: [Como Utilizar](https://learning.getpostman.com/getting-started/)
 Testando a api:
 
-Escolhe o verbo Http: GET, POST, PUT ou DELETE no primeiro campo, depois preenche a url do serviço. A seguir preenche o campo da aba body com o json de envio de dados caso necessário. Após preenchimento basca clicar em "Send" e observar a resposta que é retornada a partir da requisição.
+Escolher o verbo Http: GET, POST, PUT ou DELETE no primeiro campo, depois preencher a url do serviço. A seguir preencher o campo da aba body com o json[1] de envio de dados caso necessário. Após preenchimento basca clicar em "Send" e observar a resposta que é retornada a partir da requisição.
 
+[1] {"nome":"Teste da Silva", "idade":"12"}
 
 
 
