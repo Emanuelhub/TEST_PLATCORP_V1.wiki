@@ -1,8 +1,8 @@
 Url da aplicação hospedada no Heroku: https://test-platcorp-v1-api.herokuapp.com/
 
-O formato de retorno da api é dividido em **dados** e **erros**:
+O formato de retorno da api é dividido em **dados** e **erros**: { "data": {}, "erros": [] }
 
-Exemplo de retorno de uma requisição com a url https://test-platcorp-v1-api.herokuapp.com/clientes/1 :
+Exemplo de retorno de uma requisição após um cadastro com a url https://test-platcorp-v1-api.herokuapp.com/clientes/1 :
 
 ***
 
@@ -27,10 +27,9 @@ Exemplo de retorno de uma requisição com a url https://test-platcorp-v1-api.he
 
 ***
 
-### Antes de conhecer testar podemos verificar os serviços disponíveis através da ferramenta Swagger que foi configurada na aplicação, nessa ferramenta poderá ser visualizado o controller de clientes e todas os seus serviços. 
-### Para isso basta acessar a url: [https://test-platcorp-v1-api.herokuapp.com/swagger-ui.html](https://test-platcorp-v1-api.herokuapp.com/swagger-ui.html)
+* ###  Antes de testar podemos conhecer os serviços disponíveis através da ferramenta Swagger que foi configurada na aplicação, nesta ferramenta poderá ser visualizado o controller de clientes e todas os seus serviços. Para isso basta acessar a url: [https://test-platcorp-v1-api.herokuapp.com/swagger-ui.html](https://test-platcorp-v1-api.herokuapp.com/swagger-ui.html) 
 
-Para realizar as requisições para consumir os serviços utilizando duas ferramentas: o comando linux **Curl** e o programa **Postman**. O primeiro é uma ferramenta para transportar dados para servidores que utiliza dentre outros, o protocolo o Http. A segunda ferramenta é o Postman, que possui uma interface gráfica tanto para construir as requisições como para exibir as respostas dos serviços.
+Para realizar as requisições para consumir os serviços pode ser utilizado duas ferramentas: o comando linux **Curl** e o programa **Postman**. O primeiro é uma ferramenta para transportar dados para servidores que utiliza dentre outros, o protocolo o Http. A segunda ferramenta é o Postman, que possui uma interface gráfica tanto para construir as requisições como para exibir as respostas dos serviços.
 
 # Curl - Linux
 **Instalação**: :# apt-get install crul 
@@ -55,8 +54,8 @@ curl -X PUT "https://test-platcorp-v1-api.herokuapp.com/clientes/1" -H "Content-
 curl -X DELETE "https://test-platcorp-v1-api.herokuapp.com/clientes/1";
 
 # Postman
-## Instalação: Linux, Windows e para Mac -> [Download](https://www.getpostman.com/apps)
-## Como gerar as requisições Http: [Como Utilizar](https://learning.getpostman.com/getting-started/)
+### Instalação: Linux, Windows e para Mac -> [Download](https://www.getpostman.com/apps)
+### Como gerar as requisições Http: [Como Utilizar](https://learning.getpostman.com/getting-started/)
 Testando a api:
 
 Escolhe o verbo Http: GET, POST, PUT ou DELETE no primeiro campo, depois preenche a url do serviço. A seguir preenche o campo da aba body com o json de envio de dados caso necessário. Após preenchimento basca clicar em "Send" e observar a resposta que é retornada a partir da requisição.
