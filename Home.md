@@ -4,6 +4,6 @@ Welcome to the TEST_PLATCORP_V1 wiki!
 
 [Manual Utilização](https://github.com/Emanuelhub/TEST_PLATCORP_V1/wiki/Como-Utilizar-a-api-de-servi%C3%A7os)
 
-Ferramentas Utilizadas
+[Ferramentas Utilizadas](https://github.com/Emanuelhub/TEST_PLATCORP_V1/wiki/Ferramentas-Utilizadas)
 
 Como testar
