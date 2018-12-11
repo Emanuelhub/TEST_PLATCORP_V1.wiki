@@ -2,7 +2,7 @@ Url da aplicação hospedada no Heroku: https://test-platcorp-v1-api.herokuapp.c
 
 O formato de retorno da api é dividido em **dados** e **erros**: { "data": {}, "erros": [] }
 
-Exemplo de retorno de uma requisição após um cadastro com a url https://test-platcorp-v1-api.herokuapp.com/clientes/1 :
+Segue um exemplo de retorno de uma requisição após um cadastro com a url https://test-platcorp-v1-api.herokuapp.com/clientes/1 :
 
 ***
 
